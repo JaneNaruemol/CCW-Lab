@@ -1,0 +1,53 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+.box {
+    border: 1px solid green;
+    height: 325px;
+    width: 250px;
+    text-align: center;
+    border-radius: 8px;
+    margin: 100px auto;
+    position: relative;
+}
+
+.letter {
+    border: 1px solid violet;
+    font-size: 20px;
+    display: flex;
+    align-items: flex-start;
+    position: absolute;
+    top: 0;
+    opacity: 50%;
+}
+
+.number {
+    border: 1px solid purple;
+    background-color: red;
+    color: white;
+    font-size: 25px;
+    display: flex;
+    align-items: flex-end;
+    position: absolute;
+    top: -15px;
+    right: -15px;
+    border-radius: 80px;
+    width: 40px;
+    height: 40px;
+    justify-content: center;
+    
+}
+
+.badge {
+    border: 1px solid blue;
+    align-items: center;
+}
+
+.name {
+    border: 1px solid red;
+    font-size: 30px;
+    flex-basis: 50%;
+}
